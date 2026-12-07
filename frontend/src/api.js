@@ -6,3 +6,24 @@ export async function fetchTodos(status = 'all') {
   if (!res.ok) throw new Error('TODOの取得に失敗しました')
   return res.json()
 }
+// TODOを登録する
+export async function createTodo(todo) {
+  const res = await fetch(`${API_URL}/api/todos`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(todo),
+  })
+  if (!res.ok) throw new Error(await getErrorMessage(res, 'TODOの登録に失敗しました'))
+  return res.json()
+}
+
+// APIから返ってきたエラーメッセージを取り出す
+async function getErrorMessage(res, fallback) {
+  try {
+    const data = await res.json()
+    if (data.errors) return Object.values(data.errors).flat().join('\n')
+  } catch {
+    // 中身がJSONでなければ、用意した文言を使う
+  }
+  return fallback
+}
