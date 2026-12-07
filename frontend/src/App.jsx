@@ -3,6 +3,7 @@ import { fetchTodos } from './api'
 import FilterTabs from './components/FilterTabs'
 import TodoItem from './components/TodoItem'
 import { formatDate, todayString } from './utils/date'
+import AddTodoForm from './components/AddTodoForm'
 
 const SUMMARY_LABEL = { all: '全件', active: '未完了', completed: '完了済み' }
 
@@ -11,6 +12,7 @@ function App() {
   const [todos, setTodos] = useState([])       // 画面に表示する絞り込み後の一覧
   const [filter, setFilter] = useState('all')  // 選んでいるタブ
   const [error, setError] = useState('')
+  const [reloadKey, setReloadKey] = useState(0) // 変わると一覧を取り直す合図
 
   // タブ（filter）が変わるたびにAPIから取り直す
   useEffect(() => {
@@ -28,7 +30,7 @@ function App() {
       }
     }
     load()
-  }, [filter])
+  }, [filter, reloadKey])
 
   const counts = {
     all: allTodos.length,
@@ -53,13 +55,16 @@ function App() {
         </div>
       </header>
 
-      {/* ツールバー（登録フォームは #4 でここに追加する） */}
+      {/* ツールバー：登録フォーム + 絞り込み */}
       <div className="sticky top-0 z-20 bg-light-surface-container-low border-b border-light-outline-variant">
-        <div className="max-w-4xl w-full mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
-          <FilterTabs filter={filter} counts={counts} onChange={setFilter} />
-          <p className="font-body text-body-sm text-light-on-surface-variant">
-            {SUMMARY_LABEL[filter]} {todos.length} 件を表示中
-          </p>
+        <div className="max-w-4xl w-full mx-auto px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+          <AddTodoForm onAdded={() => setReloadKey((k) => k + 1)} />
+          <div className="flex flex-wrap items-center justify-between gap-gutter-md">
+            <FilterTabs filter={filter} counts={counts} onChange={setFilter} />
+            <p className="font-body text-body-sm text-light-on-surface-variant">
+              {SUMMARY_LABEL[filter]} {todos.length} 件を表示中
+            </p>
+          </div>
         </div>
       </div>
 
