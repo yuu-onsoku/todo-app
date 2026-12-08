@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { fetchTodos } from './api'
+import { fetchTodos, updateTodo } from './api'
+import EditTodoModal from './components/EditTodoModal'
 import FilterTabs from './components/FilterTabs'
 import TodoItem from './components/TodoItem'
 import { formatDate, todayString } from './utils/date'
@@ -13,6 +14,7 @@ function App() {
   const [filter, setFilter] = useState('all')  // 選んでいるタブ
   const [error, setError] = useState('')
   const [reloadKey, setReloadKey] = useState(0) // 変わると一覧を取り直す合図
+  const [editingTodo, setEditingTodo] = useState(null) // 編集中のTODO（nullなら閉じている）
 
   // タブ（filter）が変わるたびにAPIから取り直す
   useEffect(() => {
@@ -38,6 +40,21 @@ function App() {
     completed: allTodos.filter((t) => t.isCompleted).length,
   }
   const today = todayString()
+// チェックボックスで完了/未完了を切り替える
+async function handleToggle(todo) {
+  try {
+    await updateTodo(todo.id, {
+      content: todo.content,
+      isCompleted: !todo.isCompleted,
+      dueDate: todo.dueDate,
+    })
+    setReloadKey((k) => k + 1)
+  } catch (e) {
+    setError(e.message)
+  }
+}
+
+const reload = () => setReloadKey((k) => k + 1)
 
   return (
     <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body antialiased">
@@ -87,11 +104,25 @@ function App() {
         ) : (
           <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm divide-y divide-light-outline-variant">
             {todos.map((todo) => (
-              <TodoItem key={todo.id} todo={todo} today={today} />
+              <TodoItem
+                key={todo.id}
+                todo={todo}
+                today={today}
+                onToggle={handleToggle}
+                onEdit={setEditingTodo}
+              />
             ))}
           </div>
         )}
       </main>
+      {editingTodo && (
+  <EditTodoModal
+    key={editingTodo.id}
+    todo={editingTodo}
+    onClose={() => setEditingTodo(null)}
+    onSaved={reload}
+  />
+)}
     </div>
   )
 }
