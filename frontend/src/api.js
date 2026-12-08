@@ -17,6 +17,17 @@ export async function createTodo(todo) {
   return res.json()
 }
 
+// TODOを更新する
+export async function updateTodo(id, todo) {
+  const res = await fetch(`${API_URL}/api/todos/${id}`, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(todo),
+  })
+  if (!res.ok) throw new Error(await getErrorMessage(res, 'TODOの更新に失敗しました'))
+  return res.json()
+}
+
 // APIから返ってきたエラーメッセージを取り出す
 async function getErrorMessage(res, fallback) {
   try {

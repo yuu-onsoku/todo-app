@@ -23,7 +23,7 @@ function StatusBadge({ todo, today }) {
   )
 }
 
-export default function TodoItem({ todo, today }) {
+export default function TodoItem({ todo, today, onToggle, onEdit }) {
   const textStyle = todo.isCompleted
     ? 'line-through text-light-on-surface-variant'
     : 'text-light-on-surface'
@@ -35,9 +35,9 @@ export default function TodoItem({ todo, today }) {
         <input
           type="checkbox"
           checked={todo.isCompleted}
-          readOnly
-          aria-label={`${todo.content}を完了にする`}
-          className="w-5 h-5 rounded-sm border-light-outline text-light-primary focus:ring-light-primary shrink-0"
+          onChange={() => onToggle(todo)}
+          aria-label={`${todo.content}を${todo.isCompleted ? '未完了に戻す' : '完了にする'}`}
+          className="w-5 h-5 rounded-sm border-light-outline text-light-primary focus:ring-light-primary cursor-pointer shrink-0"
         />
         <div className="flex flex-col gap-gutter-xs flex-1 min-w-0">
           <div className="flex flex-wrap items-center gap-gutter-sm">
@@ -54,7 +54,17 @@ export default function TodoItem({ todo, today }) {
           </div>
         </div>
       </div>
-      {/* 編集・削除ボタンは #5・#6 で追加する */}
+      <div className="flex items-center gap-gutter-xs shrink-0">
+  <button
+    type="button"
+    onClick={() => onEdit(todo)}
+    aria-label="編集する"
+    className="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container cursor-pointer"
+  >
+    <span className="material-symbols-outlined" style={{ fontSize: 20 }} aria-hidden="true">edit</span>
+  </button>
+  {/* 削除ボタンは #6 で追加する */}
+</div>
     </article>
   )
 }
