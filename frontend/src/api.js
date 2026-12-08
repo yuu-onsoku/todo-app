@@ -28,6 +28,12 @@ export async function updateTodo(id, todo) {
   return res.json()
 }
 
+// TODOを削除する（物理削除）
+export async function deleteTodo(id) {
+  const res = await fetch(`${API_URL}/api/todos/${id}`, { method: 'DELETE' })
+  if (!res.ok) throw new Error('TODOの削除に失敗しました')
+}
+
 // APIから返ってきたエラーメッセージを取り出す
 async function getErrorMessage(res, fallback) {
   try {
