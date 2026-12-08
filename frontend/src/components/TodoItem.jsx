@@ -23,7 +23,7 @@ function StatusBadge({ todo, today }) {
   )
 }
 
-export default function TodoItem({ todo, today, onToggle, onEdit }) {
+export default function TodoItem({ todo, today, onToggle, onEdit, onDelete }) {
   const textStyle = todo.isCompleted
     ? 'line-through text-light-on-surface-variant'
     : 'text-light-on-surface'
@@ -63,7 +63,14 @@ export default function TodoItem({ todo, today, onToggle, onEdit }) {
   >
     <span className="material-symbols-outlined" style={{ fontSize: 20 }} aria-hidden="true">edit</span>
   </button>
-  {/* 削除ボタンは #6 で追加する */}
+  <button
+  type="button"
+  onClick={() => onDelete(todo)}
+  aria-label="削除する"
+  className="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container cursor-pointer"
+>
+  <span className="material-symbols-outlined" style={{ fontSize: 20 }} aria-hidden="true">delete</span>
+</button>
 </div>
     </article>
   )

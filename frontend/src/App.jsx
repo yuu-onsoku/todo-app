@@ -5,6 +5,7 @@ import FilterTabs from './components/FilterTabs'
 import TodoItem from './components/TodoItem'
 import { formatDate, todayString } from './utils/date'
 import AddTodoForm from './components/AddTodoForm'
+import DeleteTodoModal from './components/DeleteTodoModal'
 
 const SUMMARY_LABEL = { all: '全件', active: '未完了', completed: '完了済み' }
 
@@ -15,6 +16,7 @@ function App() {
   const [error, setError] = useState('')
   const [reloadKey, setReloadKey] = useState(0) // 変わると一覧を取り直す合図
   const [editingTodo, setEditingTodo] = useState(null) // 編集中のTODO（nullなら閉じている）
+  const [deletingTodo, setDeletingTodo] = useState(null) // 削除確認中のTODO
 
   // タブ（filter）が変わるたびにAPIから取り直す
   useEffect(() => {
@@ -110,6 +112,7 @@ const reload = () => setReloadKey((k) => k + 1)
                 today={today}
                 onToggle={handleToggle}
                 onEdit={setEditingTodo}
+                onDelete={setDeletingTodo}
               />
             ))}
           </div>
@@ -121,6 +124,14 @@ const reload = () => setReloadKey((k) => k + 1)
     todo={editingTodo}
     onClose={() => setEditingTodo(null)}
     onSaved={reload}
+  />
+)}
+{deletingTodo && (
+  <DeleteTodoModal
+    key={deletingTodo.id}
+    todo={deletingTodo}
+    onClose={() => setDeletingTodo(null)}
+    onDeleted={reload}
   />
 )}
     </div>
