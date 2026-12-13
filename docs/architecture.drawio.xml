@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="1UnanpqLsZ5sxA0qzu2k">
+    <mxGraphModel dx="2516" dy="2190" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dOdPvQhtg6BXvogHnePE-60" edge="1" parent="1" source="dOdPvQhtg6BXvogHnePE-55" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;endArrow=classic;endFill=1;dashed=1;strokeWidth=2;entryX=0.773;entryY=1.004;entryDx=0;entryDy=0;entryPerimeter=0;" target="dOdPvQhtg6BXvogHnePE-46">
+          <mxGeometry relative="1" x="-0.7474" as="geometry">
+            <Array as="points">
+              <mxPoint x="729.3" y="10" />
+              <mxPoint x="730" y="-10" />
+              <mxPoint x="1018.2" y="-10" />
+            </Array>
+            <mxPoint x="820" y="-60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-82" connectable="0" parent="dOdPvQhtg6BXvogHnePE-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;b&gt;App Service へデプロイ&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6957" y="-1" as="geometry">
+            <mxPoint x="106" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="デプロイ&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="113.04" width="113.5" x="672.5" y="21.5" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;Japan West&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 22px;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="350" width="580.75" x="569.25" y="-390" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-117" edge="1" parent="1" source="dOdPvQhtg6BXvogHnePE-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" x="-0.044" as="geometry">
+            <mxPoint x="1520" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-124" connectable="0" parent="dOdPvQhtg6BXvogHnePE-117" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 33px;&quot;&gt;Azure&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.972" y="4" as="geometry">
+            <mxPoint x="62" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-123" edge="1" parent="1" source="dOdPvQhtg6BXvogHnePE-20" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.91;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;">
+          <mxGeometry relative="1" x="-0.0116" as="geometry">
+            <mxPoint x="159.8661417322835" y="-200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-20" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/other/Azure_A.svg;points=[[0.5,0,0],[0.5,0.91,0],[0.139,0.5,0],[0.861,0.5,0],[0.695,0.008,0],[0.977,0.994,0],[0.013,0.986,0],[0.308,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="78.08" width="82.81" x="117.19" y="-516.96" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-95" edge="1" parent="1" source="dOdPvQhtg6BXvogHnePE-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="-400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-96" connectable="0" parent="dOdPvQhtg6BXvogHnePE-95" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;HTTPS / 443：APIを直接呼び出し・JSON応答&lt;br&gt;GET・POST・PUT・DELETE　/api/todos&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0321" y="-1" as="geometry">
+            <mxPoint x="-1" y="126" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-24" connectable="0" parent="1" style="group;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="113.04000000000002" width="122" x="470" y="-630" as="geometry" />
+        </mxCell>
+        <mxCell id="qXZWEV2R4rvgPt50PVDp-1" parent="dOdPvQhtg6BXvogHnePE-24" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/devices/1/Monitor-58.svg;labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="78.08" width="86" as="geometry" />
+        </mxCell>
+        <mxCell id="qXZWEV2R4rvgPt50PVDp-2" parent="dOdPvQhtg6BXvogHnePE-24" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/devices/1/Mobile-49.svg;labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="55" width="30" x="92" y="6.0400000000000205" as="geometry" />
+        </mxCell>
+        <mxCell id="0ufKY1ECZTPp18ZBKgWr-3" parent="dOdPvQhtg6BXvogHnePE-24" style="rounded=0;whiteSpace=wrap;html=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;b&gt;ユーザー&lt;/b&gt;" vertex="1">
+          <mxGeometry height="21" width="68" x="50" y="92.04000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="0ufKY1ECZTPp18ZBKgWr-4" edge="1" parent="dOdPvQhtg6BXvogHnePE-24" source="0ufKY1ECZTPp18ZBKgWr-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="0ufKY1ECZTPp18ZBKgWr-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ufKY1ECZTPp18ZBKgWr-9" parent="dOdPvQhtg6BXvogHnePE-24" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Browser.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.498,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="44" width="55" x="15.5" y="9.04000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-1" parent="dOdPvQhtg6BXvogHnePE-24" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/font-awesome/1/React_brand.svg;labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="28" y="23.04000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-2" parent="dOdPvQhtg6BXvogHnePE-24" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/font-awesome/1/React_brand.svg;labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="21" width="21" x="96.49999999999997" y="23.04000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-27" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/app_services/App_Services.svg;points=[[0.497,0,0],[0.504,1,0],[0,0.499,0],[1,0.5,0],[0.865,0.153,0],[0.875,0.835,0],[0.125,0.835,0],[0.133,0.155,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="55" width="55" x="987.88" y="-341.25" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-29" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/identity/Enterprise_Applications.svg;points=[[0.427,0,0],[0.752,1,0],[0,0.429,0],[1,0.754,0],[0.842,0.005,0],[0.942,0.915,0],[0.013,0.85,0],[0.018,0.003,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="44" width="44" x="707.25" y="65.99999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Cloud Shell&lt;/b&gt;" vertex="1">
+          <mxGeometry height="21" width="86" x="686.25" y="113.54" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;App Service&lt;/b&gt;" vertex="1">
+          <mxGeometry height="35.95" width="92.34" x="969.21" y="-271.45" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-35" edge="1" parent="1" source="dOdPvQhtg6BXvogHnePE-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dOdPvQhtg6BXvogHnePE-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-54" edge="1" parent="1" source="dOdPvQhtg6BXvogHnePE-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;strokeWidth=2;">
+          <mxGeometry relative="1" x="-0.2701" as="geometry">
+            <mxPoint x="160" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-125" connectable="0" parent="dOdPvQhtg6BXvogHnePE-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;git push&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1885" y="4" as="geometry">
+            <mxPoint x="-262" y="-81" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-62" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.565;entryY=1.009;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;strokeWidth=2;">
+          <mxGeometry relative="1" x="-0.3602" as="geometry">
+            <mxPoint x="729.7" y="263.3299999999999" as="sourcePoint" />
+            <mxPoint x="728.8274999999999" y="135.55736000000024" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-63" connectable="0" parent="dOdPvQhtg6BXvogHnePE-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;b&gt;zipファイルをアップロード&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.5093" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-71" edge="1" parent="1" source="dOdPvQhtg6BXvogHnePE-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;strokeWidth=2;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="dOdPvQhtg6BXvogHnePE-68" value="">
+          <mxGeometry relative="1" x="-0.6365" as="geometry">
+            <mxPoint x="1265" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-126" connectable="0" parent="dOdPvQhtg6BXvogHnePE-71" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;dotnet ef database update（テーブル作成）&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.7586" y="2" as="geometry">
+            <mxPoint x="2" y="111" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-47" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/devices/1/Laptop-29.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="47.67" width="55" x="710" y="263.33" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;開発者PC&lt;/b&gt;" vertex="1">
+          <mxGeometry height="21" width="86" x="700" y="335.04" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-159" edge="1" parent="1" source="dOdPvQhtg6BXvogHnePE-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;entryX=0.707;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;" target="dOdPvQhtg6BXvogHnePE-46">
+          <mxGeometry relative="1" x="-0.0435" as="geometry">
+            <Array as="points">
+              <mxPoint x="1335" y="-440" />
+              <mxPoint x="979.8" y="-440" />
+            </Array>
+            <mxPoint x="1010" y="-430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-160" connectable="0" parent="dOdPvQhtg6BXvogHnePE-159" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;b&gt;EF Core（Npgsql）：SQL実行・結果取得・SSL / TCP 5432&lt;/b&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0076" y="-2" as="geometry">
+            <mxPoint x="4" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;Japan East&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="422" width="330" x="1170" y="-390" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-69" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/Azure_Database_for_PostgreSQL_servers.svg;points=[[0.502,0,0],[0.508,0.995,0],[0,0.495,0],[1,0.499,0],[0.99,0.1,0],[0.986,0.9,0],[0.024,0.902,0],[0.02,0.095,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="89.47" width="68" x="1301" y="-285.41" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Azure Database for PostgreSQL（PostgreSQL 16）&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="83.5" width="251.72" x="1209.1399999999999" y="-172.5" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;b&gt;グローバル&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="149.5" width="239.57" x="240.43" y="-385" as="geometry" />
+        </mxCell>
+        <mxCell id="0ufKY1ECZTPp18ZBKgWr-1" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/preview/Static_Apps.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="54" width="68" x="276" y="-329.26" as="geometry" />
+        </mxCell>
+        <mxCell id="0ufKY1ECZTPp18ZBKgWr-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;b&gt;Azure Static Web Apps：React&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="250" y="-270.00000000000006" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-58" edge="1" parent="1" source="dOdPvQhtg6BXvogHnePE-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;entryX=0.45;entryY=0.938;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;strokeWidth=2;" target="0ufKY1ECZTPp18ZBKgWr-2">
+          <mxGeometry relative="1" x="-0.0593" as="geometry">
+            <mxPoint x="380.22" y="-50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-59" connectable="0" parent="dOdPvQhtg6BXvogHnePE-58" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;b&gt;CI&amp;nbsp; /&amp;nbsp; CDの自動ビルド・公開&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6842" as="geometry">
+            <mxPoint x="-80" y="-158" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-87" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Reactの画面&lt;br&gt;ファイルを配信&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="86" x="384" y="-270" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-91" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Browser.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.498,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="52" width="65" x="394.5" y="-327.26" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-89" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/font-awesome/1/React_brand.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="39" width="39" x="407.5" y="-314.26" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-92" edge="1" parent="1" source="qXZWEV2R4rvgPt50PVDp-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=classic;startFill=1;" target="dOdPvQhtg6BXvogHnePE-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-93" connectable="0" parent="dOdPvQhtg6BXvogHnePE-92" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;&lt;b&gt;HTTPS / 443：画面ファイルの取得・配信&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2634" y="-1" as="geometry">
+            <mxPoint x="-44" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-94" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Vaga-1990/zip-952.png;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="633.5" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-97" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/developer/1/C-32.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="611" y="-334.25" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-100" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/developer/1/icon.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="787.17" y="-334.25" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;ASP.NET Core Web API&lt;/b&gt;" vertex="1">
+          <mxGeometry height="38.12" width="92.34" x="764.9999999999999" y="-273.62" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-102" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;C#&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="68" x="600.99" y="-270" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-105" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Azure_Linux.svg;points=[[0.538,0,0],[0.435,1,0],[0.174,0.5,0],[1,0.791,0],[0.864,0.075,0],[0.915,0.977,0],[0,1,0],[0.338,0.088,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="38.12" width="37.25" x="689.16" y="-234.06" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-106" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Linux（.NET 10）&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="131.75" x="640.5" y="-183" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-120" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="200" as="sourcePoint" />
+            <mxPoint x="1520" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-121" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="200" as="sourcePoint" />
+            <mxPoint x="520" y="-200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-122" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="-200" as="sourcePoint" />
+            <mxPoint x="520" y="-200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-138" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="273.5" width="260" x="-120" y="-319.99999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-127" parent="dOdPvQhtg6BXvogHnePE-138" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;凡例&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="251.71681415929203" width="251.71681415929203" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-133" edge="1" parent="dOdPvQhtg6BXvogHnePE-138" source="dOdPvQhtg6BXvogHnePE-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;strokeWidth=3;" target="dOdPvQhtg6BXvogHnePE-129">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-134" connectable="0" parent="dOdPvQhtg6BXvogHnePE-133" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;b&gt;実線：稼働時の通信&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0204" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-128" parent="dOdPvQhtg6BXvogHnePE-138" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;通信元&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36.78103448275862" width="74.24344827586208" x="26.896551724137932" y="74.61834482758621" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-129" parent="dOdPvQhtg6BXvogHnePE-138" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;通信先&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36.78103448275862" width="74.24344827586208" x="26.896551724137932" y="188.62068965517238" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-135" edge="1" parent="dOdPvQhtg6BXvogHnePE-138" source="dOdPvQhtg6BXvogHnePE-130" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=none;startFill=0;strokeWidth=3;dashed=1;" target="dOdPvQhtg6BXvogHnePE-131">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-136" connectable="0" parent="dOdPvQhtg6BXvogHnePE-135" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;点線：デプロイ経路&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0753" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-130" parent="dOdPvQhtg6BXvogHnePE-138" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;デプロイ元&lt;/font&gt;" vertex="1">
+          <mxGeometry height="35.951103448275866" width="77.10344827586206" x="152.41379310344828" y="75.44827586206897" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-131" parent="dOdPvQhtg6BXvogHnePE-138" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;デプロイ先&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36.78103448275862" width="92.3448275862069" x="144.79310344827587" y="188.62068965517238" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-142" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fillColor=#FBFFB6;strokeColor=#36393d;" value="&lt;div&gt;&lt;b&gt;GET /api/todos?status=…&amp;nbsp; &amp;nbsp;一覧取得&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;POST&amp;nbsp; &amp;nbsp; /api/todos&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; 登録&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;PUT&amp;nbsp; &amp;nbsp; &amp;nbsp;/api/todos/{id}&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;更新&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;DELETE&amp;nbsp; /api/todos/{id}&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;削除&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102.5" width="230.75" x="910" y="-208.6" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-147" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F9FFBA;strokeColor=#36393d;align=left;" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;環境変数（アプリ設定）&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;・ConnectionStrings__DefaultConnection：DBの接続文字列&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;・AllowedOrigins__0：CORSで許可する画面のURL&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="292" x="588" y="-140" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-155" connectable="0" parent="1" style="group;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="130" width="420" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-7" parent="dOdPvQhtg6BXvogHnePE-155" style="dashed=0;outlineConnect=0;html=1;align=center;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;shape=mxgraph.weblogos.github;labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="44" width="45" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-8" parent="dOdPvQhtg6BXvogHnePE-155" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.git_repository;labelPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="30" width="23.08" x="93.41999999999999" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-11" edge="1" parent="dOdPvQhtg6BXvogHnePE-155" source="dOdPvQhtg6BXvogHnePE-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="dOdPvQhtg6BXvogHnePE-10" value="&lt;b&gt;mainにpush&lt;/b&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-9" parent="dOdPvQhtg6BXvogHnePE-155" style="rounded=0;whiteSpace=wrap;html=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;b&gt;リポジトリ&lt;br&gt;yuu-onsoku/todo-app&lt;/b&gt;" vertex="1">
+          <mxGeometry height="39" width="131.75" x="28.25" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-10" parent="dOdPvQhtg6BXvogHnePE-155" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;b&gt;GitHub Actions&lt;br&gt;ビルド・デプロイ&lt;/b&gt;" vertex="1">
+          <mxGeometry height="39" width="120" x="280" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-14" edge="1" parent="dOdPvQhtg6BXvogHnePE-155" source="dOdPvQhtg6BXvogHnePE-52" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="30" as="sourcePoint" />
+            <mxPoint x="420" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-16" edge="1" parent="dOdPvQhtg6BXvogHnePE-155" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.8" as="geometry">
+            <mxPoint x="20" y="130" as="sourcePoint" />
+            <mxPoint x="420" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-18" edge="1" parent="dOdPvQhtg6BXvogHnePE-155" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="20" y="130" as="sourcePoint" />
+            <mxPoint x="20" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-53" edge="1" parent="dOdPvQhtg6BXvogHnePE-155" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="dOdPvQhtg6BXvogHnePE-52" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="50" y="30" as="sourcePoint" />
+            <mxPoint x="420" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-52" parent="dOdPvQhtg6BXvogHnePE-155" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;GitHub&lt;/font&gt;" vertex="1">
+          <mxGeometry height="21" width="55" x="53" y="11.5" as="geometry" />
+        </mxCell>
+        <mxCell id="dOdPvQhtg6BXvogHnePE-158" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FBFFB6;strokeColor=#36393d;" value="&lt;div&gt;ファイアウォール規則&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;・Azure内のサービスからの接続を許可（App Service用）&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;・開発者PCのIPアドレスを許可（テーブル作成用）&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;・それ以外からの接続は拒否&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78.08" width="310" x="1180" y="-56.58" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
