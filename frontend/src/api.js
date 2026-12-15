@@ -13,7 +13,8 @@ export async function createTodo(todo) {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(todo),
   })
-  if (!res.ok) throw new Error(await getErrorMessage(res, 'TODOの登録に失敗しました'))
+  if (!res.ok)
+    throw new Error(await getErrorMessage(res, 'TODOの登録に失敗しました'))
   return res.json()
 }
 
@@ -24,7 +25,8 @@ export async function updateTodo(id, todo) {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(todo),
   })
-  if (!res.ok) throw new Error(await getErrorMessage(res, 'TODOの更新に失敗しました'))
+  if (!res.ok)
+    throw new Error(await getErrorMessage(res, 'TODOの更新に失敗しました'))
   return res.json()
 }
 

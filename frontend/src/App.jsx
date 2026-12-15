@@ -11,8 +11,8 @@ const SUMMARY_LABEL = { all: '全件', active: '未完了', completed: '完了�
 
 function App() {
   const [allTodos, setAllTodos] = useState([]) // 件数を数えるための全件
-  const [todos, setTodos] = useState([])       // 画面に表示する絞り込み後の一覧
-  const [filter, setFilter] = useState('all')  // 選んでいるタブ
+  const [todos, setTodos] = useState([]) // 画面に表示する絞り込み後の一覧
+  const [filter, setFilter] = useState('all') // 選んでいるタブ
   const [error, setError] = useState('')
   const [reloadKey, setReloadKey] = useState(0) // 変わると一覧を取り直す合図
   const [editingTodo, setEditingTodo] = useState(null) // 編集中のTODO（nullなら閉じている）
@@ -42,21 +42,21 @@ function App() {
     completed: allTodos.filter((t) => t.isCompleted).length,
   }
   const today = todayString()
-// チェックボックスで完了/未完了を切り替える
-async function handleToggle(todo) {
-  try {
-    await updateTodo(todo.id, {
-      content: todo.content,
-      isCompleted: !todo.isCompleted,
-      dueDate: todo.dueDate,
-    })
-    setReloadKey((k) => k + 1)
-  } catch (e) {
-    setError(e.message)
+  // チェックボックスで完了/未完了を切り替える
+  async function handleToggle(todo) {
+    try {
+      await updateTodo(todo.id, {
+        content: todo.content,
+        isCompleted: !todo.isCompleted,
+        dueDate: todo.dueDate,
+      })
+      setReloadKey((k) => k + 1)
+    } catch (e) {
+      setError(e.message)
+    }
   }
-}
 
-const reload = () => setReloadKey((k) => k + 1)
+  const reload = () => setReloadKey((k) => k + 1)
 
   return (
     <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body antialiased">
@@ -64,12 +64,24 @@ const reload = () => setReloadKey((k) => k + 1)
       <header className="bg-light-surface-container-lowest border-b border-light-outline-variant">
         <div className="max-w-4xl w-full mx-auto px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-md">
           <div className="flex items-baseline gap-gutter-md">
-            <h1 className="font-display text-display-lg-mobile md:text-display-lg">TODO一覧</h1>
-            <span className="font-mono text-mono-sm text-light-on-surface-variant">TaskNote</span>
+            <h1 className="font-display text-display-lg-mobile md:text-display-lg">
+              TODO一覧
+            </h1>
+            <span className="font-mono text-mono-sm text-light-on-surface-variant">
+              TaskNote
+            </span>
           </div>
           <div className="flex items-center gap-gutter-sm text-light-on-surface-variant">
-            <span className="material-symbols-outlined" style={{ fontSize: 18 }} aria-hidden="true">today</span>
-            <span className="font-mono text-mono-sm tabular-nums">{formatDate(today)}</span>
+            <span
+              className="material-symbols-outlined"
+              style={{ fontSize: 18 }}
+              aria-hidden="true"
+            >
+              today
+            </span>
+            <span className="font-mono text-mono-sm tabular-nums">
+              {formatDate(today)}
+            </span>
           </div>
         </div>
       </header>
@@ -90,15 +102,26 @@ const reload = () => setReloadKey((k) => k + 1)
       {/* 一覧 */}
       <main className="flex-1 w-full max-w-4xl mx-auto px-page-margin py-gutter-lg">
         {error && (
-          <p role="alert" className="mb-gutter-md px-gutter-md py-gutter-sm rounded-sm bg-light-error-container text-light-on-error-container font-body text-body-sm">
+          <p
+            role="alert"
+            className="mb-gutter-md px-gutter-md py-gutter-sm rounded-sm bg-light-error-container text-light-on-error-container font-body text-body-sm"
+          >
             {error}
           </p>
         )}
 
         {todos.length === 0 ? (
           <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-section text-center flex flex-col items-center gap-gutter-sm">
-            <span className="material-symbols-outlined text-light-on-surface-variant" style={{ fontSize: 32 }} aria-hidden="true">task_alt</span>
-            <p className="font-headline text-title-md">該当するTODOはありません</p>
+            <span
+              className="material-symbols-outlined text-light-on-surface-variant"
+              style={{ fontSize: 32 }}
+              aria-hidden="true"
+            >
+              task_alt
+            </span>
+            <p className="font-headline text-title-md">
+              該当するTODOはありません
+            </p>
             <p className="font-body text-body-sm text-light-on-surface-variant">
               新しいTODOを登録するか、絞り込み条件を切り替えてください。
             </p>
@@ -119,21 +142,21 @@ const reload = () => setReloadKey((k) => k + 1)
         )}
       </main>
       {editingTodo && (
-  <EditTodoModal
-    key={editingTodo.id}
-    todo={editingTodo}
-    onClose={() => setEditingTodo(null)}
-    onSaved={reload}
-  />
-)}
-{deletingTodo && (
-  <DeleteTodoModal
-    key={deletingTodo.id}
-    todo={deletingTodo}
-    onClose={() => setDeletingTodo(null)}
-    onDeleted={reload}
-  />
-)}
+        <EditTodoModal
+          key={editingTodo.id}
+          todo={editingTodo}
+          onClose={() => setEditingTodo(null)}
+          onSaved={reload}
+        />
+      )}
+      {deletingTodo && (
+        <DeleteTodoModal
+          key={deletingTodo.id}
+          todo={deletingTodo}
+          onClose={() => setDeletingTodo(null)}
+          onDeleted={reload}
+        />
+      )}
     </div>
   )
 }

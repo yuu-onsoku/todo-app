@@ -44,7 +44,9 @@ export default function AddTodoForm({ onAdded }) {
         {/* 内容 */}
         <label className="flex-1 flex flex-col gap-gutter-xs">
           <div className="flex items-center justify-between gap-gutter-sm">
-            <span className="font-label text-label-sm">新しいTODOを追加（全角100文字まで）</span>
+            <span className="font-label text-label-sm">
+              新しいTODOを追加（全角100文字まで）
+            </span>
             <span className="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
               {content.length} / 100
             </span>
@@ -76,13 +78,24 @@ export default function AddTodoForm({ onAdded }) {
           disabled={submitting}
           className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container disabled:opacity-50 cursor-pointer shrink-0"
         >
-          <span className="material-symbols-outlined" style={{ fontSize: 18 }} aria-hidden="true">add</span>
-          <span className="font-label text-label-lg">{submitting ? '追加中…' : '追加する'}</span>
+          <span
+            className="material-symbols-outlined"
+            style={{ fontSize: 18 }}
+            aria-hidden="true"
+          >
+            add
+          </span>
+          <span className="font-label text-label-lg">
+            {submitting ? '追加中…' : '追加する'}
+          </span>
         </button>
       </div>
 
       {error && (
-        <p role="alert" className="font-body text-body-sm text-light-error whitespace-pre-line">
+        <p
+          role="alert"
+          className="font-body text-body-sm text-light-error whitespace-pre-line"
+        >
           {error}
         </p>
       )}
