@@ -4,9 +4,12 @@ const TABS = [
   { value: 'completed', label: '完了のみ' },
 ]
 
-const BASE = 'inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-sm border transition-colors cursor-pointer'
-const SELECTED = 'bg-light-surface-container-lowest text-light-primary border-light-outline-variant'
-const NOT_SELECTED = 'text-light-on-surface-variant border-transparent hover:text-light-on-surface hover:bg-light-surface-container-low'
+const BASE =
+  'inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-sm border transition-colors cursor-pointer'
+const SELECTED =
+  'bg-light-surface-container-lowest text-light-primary border-light-outline-variant'
+const NOT_SELECTED =
+  'text-light-on-surface-variant border-transparent hover:text-light-on-surface hover:bg-light-surface-container-low'
 
 export default function FilterTabs({ filter, counts, onChange }) {
   return (

@@ -55,7 +55,9 @@ export default function EditTodoModal({ todo, onClose, onSaved }) {
         {/* ヘッダー */}
         <header className="flex items-start justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant">
           <div className="flex flex-col gap-gutter-xs">
-            <h2 id="edit-modal-title" className="font-headline text-title-md">TODOを編集</h2>
+            <h2 id="edit-modal-title" className="font-headline text-title-md">
+              TODOを編集
+            </h2>
             <p className="font-body text-body-sm text-light-on-surface-variant">
               内容・完了状態・予定日を変更して保存できます。
             </p>
@@ -66,7 +68,13 @@ export default function EditTodoModal({ todo, onClose, onSaved }) {
             aria-label="閉じる"
             className="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface-variant hover:bg-light-surface-container-low cursor-pointer"
           >
-            <span className="material-symbols-outlined" style={{ fontSize: 20 }} aria-hidden="true">close</span>
+            <span
+              className="material-symbols-outlined"
+              style={{ fontSize: 20 }}
+              aria-hidden="true"
+            >
+              close
+            </span>
           </button>
         </header>
 
@@ -74,7 +82,9 @@ export default function EditTodoModal({ todo, onClose, onSaved }) {
           {/* 内容 */}
           <label className="flex flex-col gap-gutter-xs">
             <div className="flex items-center justify-between">
-              <span className="font-label text-label-sm">内容（全角100文字まで）</span>
+              <span className="font-label text-label-sm">
+                内容（全角100文字まで）
+              </span>
               <span className="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
                 {content.length} / 100
               </span>
@@ -109,7 +119,9 @@ export default function EditTodoModal({ todo, onClose, onSaved }) {
                   onChange={(e) => setIsCompleted(e.target.checked)}
                   className="w-4 h-4 rounded-sm border-light-outline text-light-primary focus:ring-light-primary cursor-pointer"
                 />
-                <span className="font-label text-label-lg">{isCompleted ? '完了' : '完了にする'}</span>
+                <span className="font-label text-label-lg">
+                  {isCompleted ? '完了' : '完了にする'}
+                </span>
               </label>
             </div>
           </div>
@@ -117,17 +129,30 @@ export default function EditTodoModal({ todo, onClose, onSaved }) {
           {/* 作成日時・更新日時（読み取り専用） */}
           <div className="bg-light-surface-container-low border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm grid grid-cols-2 gap-gutter-md">
             <div className="flex flex-col gap-gutter-xs">
-              <span className="font-label text-label-sm text-light-on-surface-variant">作成日時（自動付与）</span>
-              <span className="font-mono text-mono-sm tabular-nums">{formatDateTime(todo.createdAt)}</span>
+              <span className="font-label text-label-sm text-light-on-surface-variant">
+                作成日時（自動付与）
+              </span>
+              <span className="font-mono text-mono-sm tabular-nums">
+                {formatDateTime(todo.createdAt)}
+              </span>
             </div>
             <div className="flex flex-col gap-gutter-xs">
-              <span className="font-label text-label-sm text-light-on-surface-variant">更新日時（自動更新）</span>
-              <span className="font-mono text-mono-sm tabular-nums">{formatDateTime(todo.updatedAt)}</span>
+              <span className="font-label text-label-sm text-light-on-surface-variant">
+                更新日時（自動更新）
+              </span>
+              <span className="font-mono text-mono-sm tabular-nums">
+                {formatDateTime(todo.updatedAt)}
+              </span>
             </div>
           </div>
 
           {error && (
-            <p role="alert" className="font-body text-body-sm text-light-error whitespace-pre-line">{error}</p>
+            <p
+              role="alert"
+              className="font-body text-body-sm text-light-error whitespace-pre-line"
+            >
+              {error}
+            </p>
           )}
         </div>
 
@@ -145,7 +170,9 @@ export default function EditTodoModal({ todo, onClose, onSaved }) {
             disabled={saving}
             className="px-gutter-md py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container disabled:opacity-50 cursor-pointer"
           >
-            <span className="font-label text-label-lg">{saving ? '保存中…' : '保存する'}</span>
+            <span className="font-label text-label-lg">
+              {saving ? '保存中…' : '保存する'}
+            </span>
           </button>
         </footer>
       </form>

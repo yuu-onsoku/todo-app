@@ -49,7 +49,9 @@ export default function DeleteTodoModal({ todo, onClose, onDeleted }) {
           データベースから完全に削除されます。この操作は取り消せません。
         </p>
         {error && (
-          <p role="alert" className="font-body text-body-sm text-light-error">{error}</p>
+          <p role="alert" className="font-body text-body-sm text-light-error">
+            {error}
+          </p>
         )}
       </div>
 
@@ -67,7 +69,9 @@ export default function DeleteTodoModal({ todo, onClose, onDeleted }) {
           disabled={deleting}
           className="px-gutter-md py-gutter-sm bg-light-error text-light-on-error rounded-sm border border-light-error hover:opacity-90 disabled:opacity-50 cursor-pointer"
         >
-          <span className="font-label text-label-lg">{deleting ? '削除中…' : '完全に削除する'}</span>
+          <span className="font-label text-label-lg">
+            {deleting ? '削除中…' : '完全に削除する'}
+          </span>
         </button>
       </footer>
     </dialog>
