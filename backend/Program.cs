@@ -1,4 +1,5 @@
 using backend.Data;
+using backend.Services;
 
 using Microsoft.EntityFrameworkCore;
 
@@ -24,6 +25,9 @@ builder.Services.AddCors(options =>
               .AllowAnyHeader()
               .AllowAnyMethod());
 });
+
+builder.Services.AddSingleton(TimeProvider.System);
+builder.Services.AddScoped<ITodoService, TodoService>();
 
 var app = builder.Build();
 
