@@ -10,9 +10,6 @@ jobs:
   api:
     name: API（C#）
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: backend
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-dotnet@v5
