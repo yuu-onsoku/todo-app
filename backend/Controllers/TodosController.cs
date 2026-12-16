@@ -1,77 +1,57 @@
-using backend.Data;
-using backend.Models;
+using backend.Dtos;
+using backend.Services;
 
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
 namespace backend.Controllers;
 
 [ApiController]
-[Route("api/[controller]")]   // → /api/todos
+[Route("api/[controller]")] // → /api/todos
 public class TodosController : ControllerBase
 {
-    private readonly AppDbContext _context;
+    private readonly ITodoService _todoService;
 
-    public TodosController(AppDbContext context)
+    public TodosController(ITodoService todoService)
     {
-        _context = context;
+        _todoService = todoService;
     }
 
     // R: 一覧（GET /api/todos?status=all|active|completed）
     [HttpGet]
-    public async Task<ActionResult<List<Todo>>> GetTodos([FromQuery] string status = "all")
+    public async Task<ActionResult<List<TodoResponse>>> GetTodos([FromQuery] string status = "all")
     {
-        var query = _context.Todos.AsQueryable();
-
-        if (status == "active")
-            query = query.Where(t => !t.IsCompleted);
-        else if (status == "completed")
-            query = query.Where(t => t.IsCompleted);
-
-        return await query.OrderBy(t => t.DueDate).ThenBy(t => t.Id).ToListAsync();
+        return await _todoService.GetTodosAsync(status);
     }
 
     // R: 1件取得（GET /api/todos/5）
     [HttpGet("{id}")]
-    public async Task<ActionResult<Todo>> GetTodo(int id)
+    public async Task<ActionResult<TodoResponse>> GetTodo(int id)
     {
-        var todo = await _context.Todos.FindAsync(id);
-        if (todo == null) return NotFound();
+        var todo = await _todoService.GetTodoAsync(id);
+        if (todo is null)
+        {
+            return NotFound();
+        }
         return todo;
     }
 
     // C: 登録（POST /api/todos）
     [HttpPost]
-    public async Task<ActionResult<Todo>> CreateTodo(TodoRequest request)
+    public async Task<ActionResult<TodoResponse>> CreateTodo(TodoRequest request)
     {
-        var now = DateTime.UtcNow;
-        var todo = new Todo
-        {
-            Content = request.Content,
-            IsCompleted = request.IsCompleted,
-            DueDate = request.DueDate!.Value,
-            CreatedAt = now,   // 4. 作成日時はサーバーで付与
-            UpdatedAt = now    // 5. 更新日時はサーバーで付与
-        };
-
-        _context.Todos.Add(todo);
-        await _context.SaveChangesAsync();
+        var todo = await _todoService.CreateTodoAsync(request);
         return CreatedAtAction(nameof(GetTodo), new { id = todo.Id }, todo);
     }
 
     // U: 更新（PUT /api/todos/5）
     [HttpPut("{id}")]
-    public async Task<ActionResult<Todo>> UpdateTodo(int id, TodoRequest request)
+    public async Task<ActionResult<TodoResponse>> UpdateTodo(int id, TodoRequest request)
     {
-        var todo = await _context.Todos.FindAsync(id);
-        if (todo == null) return NotFound();
-
-        todo.Content = request.Content;
-        todo.IsCompleted = request.IsCompleted;
-        todo.DueDate = request.DueDate!.Value;
-        todo.UpdatedAt = DateTime.UtcNow;
-
-        await _context.SaveChangesAsync();
+        var todo = await _todoService.UpdateTodoAsync(id, request);
+        if (todo is null)
+        {
+            return NotFound();
+        }
         return todo;
     }
 
@@ -79,11 +59,11 @@ public class TodosController : ControllerBase
     [HttpDelete("{id}")]
     public async Task<IActionResult> DeleteTodo(int id)
     {
-        var todo = await _context.Todos.FindAsync(id);
-        if (todo == null) return NotFound();
-
-        _context.Todos.Remove(todo);   // DBから行そのものを消す
-        await _context.SaveChangesAsync();
+        var deleted = await _todoService.DeleteTodoAsync(id);
+        if (!deleted)
+        {
+            return NotFound();
+        }
         return NoContent();
     }
 }
